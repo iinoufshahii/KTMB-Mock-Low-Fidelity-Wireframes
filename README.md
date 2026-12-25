@@ -2,6 +2,8 @@
 
 A university UI/UX course project exploring a more user-centered train-booking experience for KTMB, Malaysia's railway service. After researching and analyzing the existing platform, I created low-fidelity wireframes in Figma to explore a clearer, simpler journey for passengers.
 
+![Scrolling through the low-fidelity KTMB wireframes](docs/demo.gif)
+
 ## Project goals
 
 - Think through the experience from a passenger's point of view.
